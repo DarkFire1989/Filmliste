@@ -1,0 +1,24 @@
+Filmliste als App
+=================
+
+Dieser Ordner ist die App-Version der Filmliste. Damit sie sich als App
+installieren lässt, muss sie über eine Webadresse mit https erreichbar sein.
+
+1. Den ganzen Ordner "Filmliste-App" auf einen Webspace mit https hochladen
+   (eigener Webspace oder ein kostenloser Dienst für statische Seiten).
+2. Die Adresse auf dem Handy in Chrome öffnen, z. B.
+   https://deine-adresse.de/Filmliste-App/
+3. Auf der Seite "App installieren" antippen (oder im Chrome-Menü
+   "App installieren" / "Zum Startbildschirm hinzufügen").
+   iPhone: in Safari auf das Teilen-Symbol, dann "Zum Home-Bildschirm".
+
+Wichtig: Die Liste wird im jeweiligen Browser bzw. in der App gespeichert,
+nicht auf dem Server. Eine Liste aus der Claude-Seite oder von einem anderen
+Gerät überträgst du über "Sichern & Wiederherstellen": dort exportieren,
+in der App importieren.
+
+Beim Tippen eines Titels fragt die App Wikidata (www.wikidata.org), ob es ein
+Film oder eine Serie ist. Dabei wird nur der eingegebene Titel übertragen.
+
+Dateien: index.html (die App), manifest.webmanifest (Name und Symbole),
+sw.js (macht die App offline nutzbar), icon-*.png (App-Symbole).
